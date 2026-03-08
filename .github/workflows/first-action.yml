@@ -5,7 +5,9 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: Print greeting
-        run: echo "Hellow world"
+        run: |
+          echo "Hellow world 1"
+          echo "Hellow world 2"
       - name: Print goodbye
         run: echo "Done - bye"  
         
