@@ -11,5 +11,5 @@ jobs:
       - name: Print goodbye
         run: echo "Done - bye"
       - name: Output Github context
-        run: echo "{{ toJson(github) }}"
+        run: echo "${{ toJson(github) }}"
         
