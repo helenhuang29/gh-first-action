@@ -9,5 +9,7 @@ jobs:
           echo "Hellow world 1"
           echo "Hellow world 2"
       - name: Print goodbye
-        run: echo "Done - bye"  
+        run: echo "Done - bye"
+      - name: Output Github context
+        run: echo "{{ toJson(github) }}"
         
